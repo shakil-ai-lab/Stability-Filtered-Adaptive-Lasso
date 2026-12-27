@@ -1,0 +1,9 @@
+{
+  "SFAL": 0.75,
+  "StabilitySelection": 0.95,
+  "mean_F1": {
+    "SFAL": 0.9450912336574101,
+    "StabilitySelection": 0.933209175084175
+  },
+  "n_development_datasets": 240
+}
