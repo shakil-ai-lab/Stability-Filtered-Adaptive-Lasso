@@ -2,6 +2,7 @@
 
 Code for the paper *Stability-Filtered Adaptive Lasso: Reliable Feature Selection
 under Multicollinearity* (Shakil Ur Rehman, ITU Lahore, 2026).
+The paper is in [`paper/SFAL_Research_Paper.pdf`](paper/SFAL_Research_Paper.pdf).
 
 When predictors are strongly correlated, the Lasso predicts well but keeps many
 irrelevant features. SFAL re-estimates ridge-based adaptive weights inside 100
@@ -36,6 +37,7 @@ model.coef_, model.intercept_, model.predict(X_new)
 ## Repository layout
 
 ```
+paper/                    SFAL_Research_Paper.pdf
 sfal/                     the method and the study's building blocks
   config.py               every constant of the study (B, tau grid, seeds, settings)
   data.py                 benchmark loader, generator, development / stress / semi-synthetic data
